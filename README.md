@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hallo! 👋
 
 <!--
 **pkim14/pkim14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### Name: Phoebe :hibiscus: 
+### Nickname: Pheebs 
+### Pronouns: she/her 
+### Fun Fact: favorite animal is an <ins>otter</ins> :otter:
+-------------
+### Hobbies:
+- shopping
+- finding new cafes/restaurants
+
+
+
